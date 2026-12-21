@@ -1,0 +1,9 @@
+venv/
+kitti/
+data/
+runs/
+contoh/
+__pycache__/
+Video penjelasan laporan/
+yolov8n.pt
+*.zip

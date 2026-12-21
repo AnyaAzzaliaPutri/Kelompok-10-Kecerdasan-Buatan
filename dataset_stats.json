@@ -1,0 +1,20 @@
+{
+ "train": {
+  "images": 600,
+  "car": 2583,
+  "van": 280,
+  "truck": 105
+ },
+ "val": {
+  "images": 150,
+  "car": 692,
+  "van": 74,
+  "truck": 28
+ },
+ "test": {
+  "images": 200,
+  "car": 796,
+  "van": 81,
+  "truck": 50
+ }
+}
